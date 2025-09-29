@@ -1,11 +1,11 @@
-### Figure Maker
+## Figure Maker
 
 There are macros to help you to make figures with montages - made the way we like them! There are other plugins for making figures in ImageJ but none did what we [wanted](#figures-the-quantixed-way), so we made our own.
 
 There is a video explaining how to use the Figure Maker [here](https://www.youtube.com/watch?v=6qORVjkCm90).
 
 
-#### Prepare your images
+### Prepare your images
 
 Load in your multichannel image, adjust how you want and then crop to a square.
 To do this select *Click Square ROI* from the >> on the toolbar.
@@ -22,7 +22,7 @@ Crop your images and save them as TIFFs.
 ![fm003](https://github.com/quantixed/imagej-macros/blob/master/img/screenshot03.png)
 
 
-#### Make a montage
+### Make a montage
 
 To make a nicely spaced montage (row of images). Select *LabCode > Figure Maker > Make Montage*
 
@@ -44,17 +44,17 @@ Your montage is saved in the same directory as the original image. The macro lea
 
 ![fm006](https://github.com/quantixed/imagej-macros/blob/master/img/screenshot06.png)
 
-#### Multiple montages
+### Multiple montages
 
 If you want to make many montages, then select *LabCode > Figure Maker > Make Montage Directory*. This macro allows the user to make montages from all TIFFs in a directory. A dialog is shown at the start that allows the user to select which channels go where and then the montages are made in batch mode.
 
-#### Movie/Stack montages
+### Movie/Stack montages
 
 It is now possible to make a montage of movies or stacks. Select *LabCode > Figure Maker > Make Montage* and point the dialog at the file you'd like to montage.
 
 If the image is a movie, or a z-stack (but not both) comprising more than one channel, then you will be able to generate a movie/stack montage.
 
-#### Optional: add ROIs and zooms
+### Optional: add ROIs and zooms
 
 Sometimes, we like to add a ROI and a zoomed version of this ROI to various panels in the montage. To do this open your montage and select *LabCode > Figure Maker > ROI Zoom*
 
@@ -84,7 +84,7 @@ In this case, **Make ROI Zoom External** will allow you to save the zoomed ROI a
 If you'd like to place the zoomed ROI as a further panel, select 0 to zoom the ROI so that it is the same size as a regular panel; otherwise, pick the magnification you'd prefer.
 The separate ROI zoom image can be used in cases where you need to show the zoom alongside the montage rather than as an inset.
 
-#### Optional: invert panels or use non-standard LUTs
+### Optional: invert panels or use non-standard LUTs
 
 The grayscale panels might look better inverted so that they are black-on-white, rather than white-on black.
 This can be helpful for dim or small features.
@@ -121,7 +121,7 @@ Note that **results from Figure Maker are saved as a flat 300 ppi RGB TIFF** rea
 
 Important note about scale bars. The code suggests a pixel size for use in the scale bar. If the scaling of your images is incorrect, then the scale bar will be the wrong size. **If the dialog box says 0.069, double-check your original image for scaling information**, 0.069 is the "pixel size" for a 300 ppi image, i.e. the scaling no longer relates to the original image. Bottom line is: **make sure you know the pixel size of your images before adding any scale bars.**
 
-#### Figures the quantixed way
+## Figures the quantixed way
 
 For multichannel microscopy images, e.g. from an immunofluorescence experiment, *quantixed* follows these rules for best practice.
 
@@ -135,7 +135,7 @@ For multichannel microscopy images, e.g. from an immunofluorescence experiment, 
 7. Grouting between conditions is 2 x grout between channels (suggested)
 8. Labelling is done in Illustrator or some other software to assemble the final figure, *not* in ImageJ
 
-#### Workflows
+## Workflows
 
 The basic workflow is to go:
 
