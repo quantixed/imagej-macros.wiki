@@ -10,16 +10,16 @@ There is a video explaining how to use the Figure Maker [here](https://www.youtu
 Load in your multichannel image, adjust how you want and then crop to a square.
 To do this select *Click Square ROI* from the >> on the toolbar.
 
-![fm001](img/screenshot01.png)
+![fm001](https://github.com/quantixed/imagej-macros/blob/master/img/screenshot01.png)
 
 This tool gives 400 x 400 pixel square ROI, right click to get a different size.
 Select the area you want.
 
-![fm002](img/screenshot02.png)
+![fm002](https://github.com/quantixed/imagej-macros/blob/master/img/screenshot02.png)
 
 Crop your images and save them as TIFFs.
 
-![fm003](img/screenshot03.png)
+![fm003](https://github.com/quantixed/imagej-macros/blob/master/img/screenshot03.png)
 
 
 #### Make a montage
@@ -30,7 +30,7 @@ You are asked to pick your cropped TIFF.
 
 You can specify the number of grayscale (channel) panels and choose the number of merges.
 
-![fm004](img/screenshot04.png)
+![fm004](https://github.com/quantixed/imagej-macros/blob/master/img/screenshot04.png)
 
 In the next dialog you can pick which panels go where in your montage and how to merge channels using which colours.
 
@@ -38,11 +38,11 @@ You can also specify a vertical (column) montage rather than horizontal (row).
 
 Grout and scale bars can be added flexibly, no border is added. This is different to ImageJ's Make Montage and makes figure rows the [way we like them](figures-the-quantixed-way)! Note that if you are going to compile montages, it's best to add a scale bar at this stage to just one of the images.
 
-![fm005](img/screenshot05.png)
+![fm005](https://github.com/quantixed/imagej-macros/blob/master/img/screenshot05.png)
 
 Your montage is saved in the same directory as the original image. The macro leaves it displayed, so that you can admire your awesome data!
 
-![fm006](img/screenshot06.png)
+![fm006](https://github.com/quantixed/imagej-macros/blob/master/img/screenshot06.png)
 
 #### Multiple montages
 
@@ -58,18 +58,18 @@ If the image is a movie, or a z-stack (but not both) comprising more than one ch
 
 Sometimes, we like to add a ROI and a zoomed version of this ROI to various panels in the montage. To do this open your montage and select *LabCode > Figure Maker > ROI Zoom*
 
-![fm007](img/screenshot07.png)
+![fm007](https://github.com/quantixed/imagej-macros/blob/master/img/screenshot07.png)
 
 You can pick which corner you want the zoom and which panels you'd like to add an ROI and zoom.
 
 After clicking OK, you are asked to select the *centre* of the ROI.
 
-![fm008](img/screenshot08.png)
+![fm008](https://github.com/quantixed/imagej-macros/blob/master/img/screenshot08.png)
 
 You are first shown a box where the ROI will be. It's possible to move its position if it's not quite right.
 Once you click OK, the resulting image is saved in the same directory as the montage.
 
-![fm009](img/screenshot09.png)
+![fm009](https://github.com/quantixed/imagej-macros/blob/master/img/screenshot09.png)
 
 Note that this code will run on stacks as well so that you can add ROIs and zooms to movies!
 
@@ -111,11 +111,11 @@ The routine is intelligent enough to recognise vertical and horizontal montages 
 
 Again, a text file is saved with the resulting compilation image so that you know which images went where.
 
-![fm0010](img/screenshot10.png)
+![fm0010](https://github.com/quantixed/imagej-macros/blob/master/img/screenshot10.png)
 
 Your compilation will save back in the same directory as the montages. Note that you can use this macro to make one compilation and then use it again to add more montages (extra rows) or other compilations. Very large compilation can be built this way.
 
-![fm0011](img/screenshot11.png)
+![fm0011](https://github.com/quantixed/imagej-macros/blob/master/img/screenshot11.png)
 
 Note that **results from Figure Maker are saved as a flat 300 ppi RGB TIFF** ready for use in Illustrator or equivalent software.
 
