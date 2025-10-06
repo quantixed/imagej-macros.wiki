@@ -36,7 +36,7 @@ In the next dialog you can pick which panels go where in your montage and how to
 
 You can also specify a vertical (column) montage rather than horizontal (row).
 
-Grout and scale bars can be added flexibly, no border is added. This is different to ImageJ's Make Montage and makes figure rows the [way we like them](figures-the-quantixed-way)! Note that if you are going to compile montages, it's best to add a scale bar at this stage to just one of the images.
+Grout and scale bars can be added flexibly, no border is added. This is different to ImageJ's Make Montage and makes figure rows the [way we like them](figures-the-quantixed-way)!
 
 ![fm005](https://github.com/quantixed/imagej-macros/blob/master/img/screenshot05.png)
 
@@ -77,7 +77,7 @@ It only works on square images and montages made from squares. If your zooms are
 
 When the ROI-Zoom version is made, a text file is saved in the same directory as the resulting image. It contains useful information that you can use to recreate the image if you need to.
 To recreate an ROI-Zoom version, open the montage and select **ROI Zoom Auto**.
-Here you will be asked for the usual details as wel as the coordinates that were saved in the text file.
+Here you will be asked for the usual details as well as the coordinates that were saved in the text file.
 
 Alternatively, you might prefer to highlight the ROI but not insert the zoomed ROI.
 In this case, **Make ROI Zoom External** will allow you to save the zoomed ROI as a separate panel.
@@ -113,13 +113,16 @@ Again, a text file is saved with the resulting compilation image so that you kno
 
 ![fm0010](https://github.com/quantixed/imagej-macros/blob/master/img/screenshot10.png)
 
-Your compilation will save back in the same directory as the montages. Note that you can use this macro to make one compilation and then use it again to add more montages (extra rows) or other compilations. Very large compilation can be built this way.
+Your compilation will save back in the same directory as the montages. Note that you can use this macro to make one compilation and then use it again to add more montages (extra rows) or other compilations. Very large compilations can be built this way.
 
 ![fm0011](https://github.com/quantixed/imagej-macros/blob/master/img/screenshot11.png)
 
 Note that **results from Figure Maker are saved as a flat 300 ppi RGB TIFF** ready for use in Illustrator or equivalent software.
 
-Important note about scale bars. The code suggests a pixel size for use in the scale bar. If the scaling of your images is incorrect, then the scale bar will be the wrong size. **If the dialog box says 0.069, double-check your original image for scaling information**, 0.069 is the "pixel size" for a 300 ppi image, i.e. the scaling no longer relates to the original image. Bottom line is: **make sure you know the pixel size of your images before adding any scale bars.**
+Important note about scale bars. The code suggests a pixel size for use in the scale bar. If the scaling of your images is incorrect, then the scale bar will be the wrong size. **If the dialog box says 0.069, double-check your original image for scaling information**, 0.069 is the "pixel size" for a 300 ppi image, i.e. the scaling no longer relates to the original image.
+If you add the scale bar at the stage of montage compilation, the scaling will probably be lost.
+
+The bottom line is: **make sure you know the pixel size of your images before adding any scale bars.**
 
 ## Figures the quantixed way
 
@@ -129,7 +132,7 @@ For multichannel microscopy images, e.g. from an immunofluorescence experiment, 
 2. In a row montage the merge is on the right. In a column montage it is at the bottom
 3. Square images, square ROIs and square zooms
 4. No border
-5. Scale bar in the bottom right corner (added to the compiled montage)
+5. Scale bar in the bottom right corner (added to the compiled montage not to each row/column)
 4. Fixed grout of 8 pixels (suggested)
 6. Scale bar of 10 µm, height of 2 x grout (suggested)
 7. Grouting between conditions is 2 x grout between channels (suggested)
@@ -144,13 +147,15 @@ The basic workflow is to go:
        |
        | (Montage Maker or Montage Maker Directory)
        v
-   MONTAGE(S)
+   MONTAGE(S) <--> ROI zooms, invert, change colours
        |
        | (Montage Compiler)
        v
 COMPILED MONTAGE
 ```
-Images can be XYC, XYCT or XYCZ. The Montage is save as RGB and will be XY, XYT or XYZ, respectively.
+Images can be XYC, XYCT or XYCZ. The Montage is saved as RGB and will be XY, XYT or XYZ, respectively. Higher dimensions, i.e. XYCTZ, are not allowed as input.
+
+Input can be 8-bit or 16-bit stacks/composites, or a single RGB image.
 
 Montages can be modified in the following ways:
 
@@ -161,4 +166,6 @@ Montages can be modified in the following ways:
 These steps can be run iteratively, e.g. ROI zooms twice, then invert, then change colors.
 Montages and modified montages can be compiled together as long as the dimensions are compatible.
 
-ROI Zoom macros and Compile Montage require images open to work with, the other macros typically do not allow open images, and you need to find the source image upon running.
+ROI Zoom macros require one open image, Compile Montage requires two or more images open to work with. The other Figure Maker macros typically do not allow open images, and you need to find the source image upon running.
+
+It is currently not possible to run Montage Maker Directory with movies (they must be made sequentially with Montage Maker). It is also not currently possible to compile Montages that are movies.
