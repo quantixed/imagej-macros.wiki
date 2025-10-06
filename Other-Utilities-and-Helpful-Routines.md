@@ -1,33 +1,57 @@
 As well as Figure Maker, there are a number of other useful routines availble.
 
-### Figure Utilities
+## Figure Utilities
 
-Check whether your figure or image is colour blind safe using this simple utility `Check_Colour_blindess.ijm`.
+Check whether your figure or image is colour blind safe using this simple utility. Select _Figure Utils > Check Colour Blindness_.
 
-### Blind Analysis
+Also in this menu, there is a tool to help calculate the grout for montages. Select _Figure Utils > Montage Sizing Helper_.
 
-`BlindAnalysis.ijm` Takes a directory of TIFFs, strips the label from them and saves them with a blinded name. A tsv called `log.txt` is created to log the association between the original file and the blinded copy. Works on TIFF only.
+## Blind Analysis
 
+Takes a directory of TIFFs, strips the label from them and saves them with a blinded name. A tab separated text file called `log.txt` is created to log the association between the original file and the blinded copy. Works on TIFF only.
 
-### ELN Saver
+## ELN Saver
 
-This is a simple utility to save a version of the file you are viewing in Fiji/ImageJ to put in your electronic lab notebook. A png version or low-res movie of the file you are looking at is saved to the Desktop with a unique name. A text file is saved to explain the filenames. 
+This is a simple utility to save a version of the file you are viewing in Fiji/ImageJ to put in your electronic lab notebook.
+A png version or low-res movie of the file you are looking at is saved to the Desktop with a unique name.
+A text file is saved to explain the filename(s). 
 
-### Movie Annotation
+## Movie Annotation
 
-Two macros that will:
+### Add arrows to a movie
 
-1. Add arrows to movies to highlight and track an object of interest. Unlike other scripts out there, this one places an arrowhead in a fixed orientation/distance from the object and allows annotations in any frame (not _all_ frames).
-2. Irregular Time Stamps - adds timestamps to movies, formatting them in hh:mm or mm:ss. Unlike other versions, negative times are allowed and the time intervals do not have to be regular. Requires a new line separated text file of times.
+Add arrows to movies to highlight and track an object of interest. Unlike other scripts out there, this one places an arrowhead in a fixed orientation/distance from the object and allows annotations in any frame (not _all_ frames).
+
+### Time Stamping
+
+Irregular Time Stamps - adds timestamps to movies, formatting them in hh:mm or mm:ss. Unlike other versions, negative times are allowed and the time intervals do not have to be regular. Requires a new line separated text file of times.
+
+### Retrieve time stamps from a file (or directory of files)
+
+This routine will save the time stamps as a csv together with the slice, channel, frame etc. To use this as input for Irregular Time Stamps, the final column needs to be taken with only one time per frame (i.e. requires some wrangling).
+
 
 --
 
-### Other utilities
+## qUtils - Other utilities
 
-In `qUtils` there are some other utility macros that we use in the lab.
+In _qUtils_ there are some other utility macros that we use in the lab.
 
-We've had problems with nd2 files being saved with a LUT that is not pure red, pure green or pure blue. This is because it uses a LUT that is based on absolute wavelengths of the fluorophore. You can use `Make_NIS_Pure_RGB.ijm` to sort out the colours.
+### Pure RGB
 
-Open all the nd2 files in a directory and save them as TIFF to another directory with `nd2SaveAsTiff.ijm`.
+We've had problems with nd2 files being saved with a LUT that is not pure red, pure green or pure blue. This is because it uses a LUT that is based on absolute wavelengths of the fluorophore. You can use _Make NIS Pure RGB_ to sort out the colours.
 
-Maybe you like to open a whole directory of images, look through them, closing the bad ones and leaving the good ones open. Perhaps you want to grab the list of good images so that you can come back to it later? Well, `PrintTitlesOfNiceImages.ijm` does this for you.
+### nd2 to TIFF
+
+To convert all nd2 files and save them as TIFF select _qUtils > nd2 Save As Tiff_.
+It will work on all nd2 files in the folder and any subfolders.
+Select the option for series/multipoint if you have those nd2 files.
+
+This routine probably works on other formats that are opened by Bio-Formats, but we haven't tested them extensively.
+
+### Log my best images
+
+Maybe you like to open a whole directory of images, look through them, closing the bad ones and leaving the good ones open?
+Perhaps you want to grab the list of good images so that you can come back to it later?
+Well, _Print Titles Of Nice Images_ does this for you.
+It doesn't guarantee that your images will actually be nice though...
