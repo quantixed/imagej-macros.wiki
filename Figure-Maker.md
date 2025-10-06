@@ -169,3 +169,17 @@ Montages and modified montages can be compiled together as long as the dimension
 ROI Zoom macros require one open image, Compile Montage requires two or more images open to work with. The other Figure Maker macros typically do not allow open images, and you need to find the source image upon running.
 
 It is currently not possible to run Montage Maker Directory with movies (they must be made sequentially with Montage Maker). It is also not currently possible to compile Montages that are movies.
+
+### Problems
+
+**The grout looks really tiny and the scale bar is very thin**
+
+The suggested grout sizes work well for 400x400 images.
+If you have 1000x1000 images the suggested grouts will look thin when imported into a figure, adjust accordingly.
+As a guide, a 600x600 image that has two panels and one merge with a grout of 8 pixels will be 1816 pixels wide.
+At 300 dpi this is a final size of 155 mm.
+A full size figure is usually 170 mm, so the figure will be ~91% of the full width of the figure.
+If you shrink it to half size, now the grout will be 4 pixels or 0.34 mm which will look quite thin.
+A rule of thumb is grout should be 1/50th of the image width, but ultimately, test it out!
+
+There is a tool called _Montage Sizing Helper_ in the _Figure Utils_ menu to help you.
