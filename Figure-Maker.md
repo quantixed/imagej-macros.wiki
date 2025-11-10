@@ -101,6 +101,12 @@ This will work on all open images so it is very simple to transform a whole bunc
 It does not work on compiled montages.
 Note: to run this, you must have _NeuroCytoLUTs_ Update Site installed.
 
+### Optional: replace a panel
+
+In most cases, if you'd like a different panel in the montage, it's best to just remake it the way you want.
+However, in other cases, if you have a movie montage, you may need to replace a panel with e.g. an annotated panel from another program.
+In this case, use **Replace Montage Panel** from the menu.
+
 #### Now put the rows together
 
 Finally, if we have more than one montage, we need to compile them together. Load in all the montages you'd like to compile. Now select *LabCode > Figure Maker > Montage Compiler*
