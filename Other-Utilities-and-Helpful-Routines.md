@@ -55,3 +55,13 @@ Maybe you like to open a whole directory of images, look through them, closing t
 Perhaps you want to grab the list of good images so that you can come back to it later?
 Well, _Print Titles Of Nice Images_ does this for you.
 It doesn't guarantee that your images will actually be nice though...
+
+### Stack Auto Contrast
+
+Are you tired of hitting command + shift + C and then clicking auto? For every channel?
+This simple macro does it for you!
+
+### Crops in space and time
+
+This routine will let you take a box or full frame, for a contiguous range of channels, frames and/or slices and save it.
+The save is either destructive or not.
