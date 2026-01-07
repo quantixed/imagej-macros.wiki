@@ -1,4 +1,4 @@
-As well as Figure Maker, there are a number of other useful routines availble.
+As well as Figure Maker, there are a number of other useful routines available.
 
 ## Figure Utilities
 
