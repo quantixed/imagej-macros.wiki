@@ -37,9 +37,6 @@ This routine will save the time stamps as a csv together with the slice, channel
 
 In _qUtils_ there are some other utility macros that we use in the lab.
 
-### Pure RGB
-
-We've had problems with nd2 files being saved with a LUT that is not pure red, pure green or pure blue. This is because it uses a LUT that is based on absolute wavelengths of the fluorophore. You can use _Make NIS Pure RGB_ to sort out the colours.
 
 ### nd2 to TIFF
 
