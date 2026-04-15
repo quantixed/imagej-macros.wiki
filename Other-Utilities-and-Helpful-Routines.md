@@ -57,6 +57,13 @@ It doesn't guarantee that your images will actually be nice though...
 
 Are you tired of hitting command + shift + C and then clicking auto? For every channel?
 This simple macro does it for you!
+It uses the current slice/frame to do the auto contrast.
+
+### Stack Auto Contrast All
+
+Want to do auto contrast on every channel for every image or stack you have open?
+Use this macro.
+Note that it uses the mid-stack, mid-movie image for each channel to do the auto-contrast.
 
 ### Crops in space and time
 
