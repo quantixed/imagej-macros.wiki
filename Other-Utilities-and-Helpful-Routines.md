@@ -2,7 +2,7 @@ As well as Figure Maker, there are a number of other useful routines available.
 
 ## Figure Utilities
 
-Check whether your figure or image is colour blind safe using this simple utility. Select _Figure Utils > Check Colour Blindness_.
+Check whether your figure or image is colour blind safe using this simple utility. Select _Figure Utils > Check Color Blindness_. It will generate a montage of the eight different color blindness simulations available in ImageJ.
 
 Also in this menu, there is a tool to help calculate the grout for montages. Select _Figure Utils > Montage Sizing Helper_.
 
