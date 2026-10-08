@@ -69,3 +69,11 @@ Note that it uses the mid-stack, mid-movie image for each channel to do the auto
 
 This routine will let you take a box or full frame, for a contiguous range of channels, frames and/or slices and save it.
 The save is either destructive or not.
+
+### Propagate min/max
+
+If you open a bunch of images, you can set the min/max of all channels (or just the currently active channel) in all the other images. Saves the hassle of clicking set and selecting checkboxes and pressing OK.
+
+### Set all to grey (or gray!)
+
+If you open a bunch of images, sometimes you just want to set all channels to grayscale or just the active channel, but do so for all open images. These macros let you do that. Note that, if the images are composite, they are changed to color or grayscale view. So if you'd like to change the active channel to grey in all images as a LUT of the channel and maintain the composite view, this won't help you!
